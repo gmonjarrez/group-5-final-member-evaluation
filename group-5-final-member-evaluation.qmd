@@ -1,0 +1,42 @@
+---
+title: "Group Member Evaluation Form"
+subtitle: "Final Report Contribution Evaluation"
+author: "Georgia Monjarrez"
+date: "August 11, 2026"
+format:
+  html:
+    toc: false
+    embed-resources: true
+    page-layout: article
+---
+
+**Group/Project:** Group 5 — CPP Farm Store Project  
+**Evaluator:** Georgia Monjarrez
+
+## Evaluation
+
+All five members contributed fairly to the project and completed work that supported the group's final report. Each member is therefore rated at 100%.
+
+| Group member | Grade | MVP |
+|---|:---:|:---:|
+| Carmen Jimenez Rodriguez | 100% | No |
+| Georgia Monjarrez | 100% | No |
+| Leeann Lewis-Waddell | 100% | **Yes** |
+| Spencer Conway | 100% | No |
+| Luis Ahumada | 100% | No |
+
+## Comments on Contributions
+
+**Carmen Jimenez Rodriguez:** Carmen participated in group planning and discussions, contributed to the project work, and helped review the group's ideas and content. Her participation supported the completion and overall quality of the final report.
+
+**Georgia Monjarrez:** I contributed to the research and development of the project content, participated in group planning, and helped organize and review the work. I also supported the group's effort to present clear recommendations for the CPP Farm Store.
+
+**Leeann Lewis-Waddell:** Leeann contributed to the project work and took responsibility for setting up and maintaining the repositories and submitting the group's assignments. Her coordination kept the group's work organized and ensured that assignments were submitted successfully. I selected Leeann as MVP because these responsibilities went above and beyond the regular contribution expected of each member.
+
+**Spencer Conway:** Spencer contributed to the project content, participated in team communication, and helped review the work as it developed. His effort and feedback supported the quality and completion of the final report.
+
+**Luis Ahumada:** Luis participated in group discussions, completed his share of the project work, and contributed ideas and feedback that supported the final report. His work helped the group complete the project successfully.
+
+## Overall Assessment
+
+Group 5 worked collaboratively throughout the CPP Farm Store Project. All members contributed to planning, developing content, discussing recommendations, and reviewing the work. There were no participation or performance problems, and each member completed a fair share of the project.
